@@ -7,13 +7,13 @@ A [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) Lua mod for **Stellar Blade** th
 ## Features
 
 - Applies your saved setting automatically once you're in-game, and again after every level load
-- **F9** switches the light on or off in-game and saves your choice
+- **Numpad 7** switches the light on or off in-game and saves your choice
 - **Page Up / Page Down** make the light brighter or dimmer (hold to keep changing it) and save the new level
 - **[ / ]** make the light warmer or cooler (hold to keep changing it) and save the new color
 - **{ / }** tint the light any color by turning around the color wheel (hold to keep changing it)
 - **; / '** make the light's shiny highlights weaker or stronger (hold to keep changing them)
 - **Numpad 8 / 2 / 4 / 6** move the light up, down, left or right around Eve, and **Numpad 5** resets it
-- **F10** reloads the config file and applies it, so you can make changes without restarting
+- **Numpad 9** reloads the config file and applies it, so you can make changes without restarting
 
 ## Requirements
 
@@ -77,7 +77,7 @@ TintStep=15
 | `TintStrength` | `0` to `1`  | How strong the tint is. `0` keeps the game's own color (default), `1` is fully saturated. The first `{` / `}` press sets it to `0.5` if it's `0` |
 | `TintStep`  | `1` to `180`   | How many degrees each `{` / `}` step turns the hue (default `15`) |
 
-Invalid values are ignored and the default is used instead. If you edit the file while the game is running, press **F10** to apply the change.
+Invalid values are ignored and the default is used instead. If you edit the file while the game is running, press **Numpad 9** to apply the change.
 
 Config files from older versions (`CharacterLight=0` or `CharacterLight=1`) are still read and are converted to the new format the next time the mod saves.
 
@@ -85,7 +85,7 @@ Config files from older versions (`CharacterLight=0` or `CharacterLight=1`) are 
 
 | Key       | Action |
 |-----------|--------|
-| F9        | Switch the light on or off and save the choice |
+| Numpad 7  | Switch the light on or off and save the choice |
 | Page Up   | Increase brightness by `Step` (turns the light on). Hold to keep increasing |
 | Page Down | Decrease brightness by `Step` (turns the light on). Hold to keep decreasing |
 | `[`       | Make the light warmer by `TempStep` (turns the light on). Hold to keep changing |
@@ -97,7 +97,7 @@ Config files from older versions (`CharacterLight=0` or `CharacterLight=1`) are 
 | Numpad 8 / 2 | Move the light up / down by `AngleStep` (turns the light on). Hold to keep moving |
 | Numpad 4 / 6 | Move the light left / right by `AngleStep` (turns the light on). Hold to keep moving |
 | Numpad 5  | Reset the light angle to the game's default |
-| F10       | Reload `CharacterLight.cfg` and apply it |
+| Numpad 9  | Reload `CharacterLight.cfg` and apply it |
 
 ## Troubleshooting
 

@@ -243,10 +243,10 @@ if not ok_hook then
     log("Failed to hook ClientRestart: " .. tostring(hook_err))
 end
 
--- F9: switch the light on or off and save it to CharacterLight.cfg
-RegisterKeyBindAsync(Key.F9, {}, function()
+-- Num 7: switch the light on or off and save it to CharacterLight.cfg (F9 belongs to FOVControl)
+RegisterKeyBindAsync(Key.NUM_SEVEN, {}, function()
     cfg.Enabled = not cfg.Enabled
-    log("F9 pressed -> " .. (cfg.Enabled and "on" or "off") .. ", NewIntensity = " .. target_intensity())
+    log("NumPad7 pressed -> " .. (cfg.Enabled and "on" or "off") .. ", NewIntensity = " .. target_intensity())
     set_char_light(target_intensity())
     Config.save()
 end)
@@ -405,11 +405,11 @@ RegisterKeyBindAsync(Key.NUM_FIVE, {}, function()
     Config.save()
 end)
 
--- F10: reload CharacterLight.cfg and apply it
-RegisterKeyBindAsync(Key.F10, {}, function()
+-- Num 9: reload CharacterLight.cfg and apply it (F10 belongs to FOVControl)
+RegisterKeyBindAsync(Key.NUM_NINE, {}, function()
     cfg = Config.reload()
-    log("F10 pressed -> config reloaded, NewIntensity = " .. target_intensity())
+    log("NumPad9 pressed -> config reloaded, NewIntensity = " .. target_intensity())
     set_char_light(target_intensity())
 end)
 
-log("Script loaded. F9 = on/off, PageUp/PageDown = brightness, [ / ] = warmer/cooler, { / } = tint hue,; / ' = less/more shine, Num8/Num2/Num4/Num6 = light angle, Num5 = reset angle, F10 = reload config.")
+log("Script loaded. Num7 = on/off, PageUp/PageDown = brightness, [ / ] = warmer/cooler, { / } = tint hue,; / ' = less/more shine, Num8/Num2/Num4/Num6 = light angle, Num5 = reset angle, Num9 = reload config.")
